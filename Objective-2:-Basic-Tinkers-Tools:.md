@@ -35,7 +35,7 @@
 7. Next, go to your Tool Station and click each of these tool icons in the following order and shift click the required Tool Parts into the slots
 
    - Pickaxe (Stone Pickaxe Head, Stone Tool Binding & Wooden Tool Rod)
-   - Mattock (Stone Shovel Head, Stone Axe Head & Wooden Tool Rod – Works on Dirts, Woods and acts as a Hoe with RClick – NOTE: Not great on Sand & Gravels)
+   - Mattock (Stone Shovel Head, Stone Axe Head & Wooden Tool Rod – Works on Dirts, Woods and acts as a Hoe with RClick (Not great on Sand & Gravels)
    - Either a Long Sword, Rapier or Broadsword (Stone Sword Blade, Stone <Hand/Cross/Wide> Guard, Wooden Tool Rod)
 
 8. This is the Order of making any Tinker Tools & Weapons
