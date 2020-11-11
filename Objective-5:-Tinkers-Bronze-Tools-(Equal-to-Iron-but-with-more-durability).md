@@ -28,6 +28,6 @@ Well Established - +XP
 
 Durability: 500|Mining Level: Diamond|Mining Speed: 6.8
 
-Cross Guard:	 Durability: 522|Attack: 2.93|Spammable
-Wide Guard:	 Durability: 875|Attack: 5.5|Blockheads
-Hand Guard: 	Durability: 835|Attack: 5.4|Long Jumper
+Cross Guard:	 Durability: 522 | Attack: 2.93 | Spammable
+Wide Guard:	 Durability: 875 | Attack: 5.5 | Blockheads
+Hand Guard: 	Durability: 835 | Attack: 5.4 | Long Jumper
