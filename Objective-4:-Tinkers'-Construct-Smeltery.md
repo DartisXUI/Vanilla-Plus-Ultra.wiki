@@ -12,7 +12,7 @@ Craft when able – will reduce 3 stacks into 2
 Smelt:
 
 2 x Sand into 2xGlass
-180 x Grout into 180xSeared Bricks (Items)
+180 x Grout into 180 x Seared Bricks (Items)
 
 Craft:
 
