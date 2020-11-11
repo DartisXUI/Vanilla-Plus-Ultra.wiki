@@ -1,4 +1,4 @@
-**NOTES:**
+### NOTES:
 
 Use Pulverizer From Thermal As It Works Better Than Simple Enderio, Which Cant Process Vibranium Ingots To Dust
 - Steel Blend is: 1:4-Pulvrized Iron:Pulverized Coal
