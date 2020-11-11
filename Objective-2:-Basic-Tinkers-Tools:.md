@@ -8,10 +8,7 @@
 -	Sword Blade
 -	Tool Rod
 -	Tool Binding
--	1 x Sword Guard of your choice:
-o	Hand Guard (Long Sword - Long Attack Reach)
-o	Cross Guard (Rapier – Attacks as fast as you click and ignores any Target Armour)
-o	Wide Guard (Broadsword – Blocks and has Highest Damage)
+-	1 x Sword Guard of your choice: Hand Guard (Long Sword - Long Attack Reach) | Cross Guard (Rapier – Attacks as fast as you click and ignores any Target Armour) | Wide Guard (Broadsword – Blocks and has Highest Damage)
 -	Place each of these Patterns into your Pattern Chest
 
 3. Go to your Part Builder with some Cobblestone & Wood Planks to start with (Metal Parts require the Smeltery, a Bucket of Lava, 3 x Aluminium Ore & 1 x Copper Ore at minimum)
