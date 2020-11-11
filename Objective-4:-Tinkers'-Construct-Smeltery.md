@@ -25,7 +25,7 @@
 - 3 x Seared Faucets (6 for deluxe)
 - 26 x Seared Bricks (Block) (all for deluxe?)
 
-Smeltery Construction:
+**Smeltery Construction:**
 
 1. Dig out a 3x3 hole in the floor and fill it with the Seared Brick (Block) to make a Base
 
