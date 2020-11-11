@@ -23,11 +23,15 @@ Once you’ve made each of your Tools/Weapons, place them back in your Tool Stat
 - 1 x Lapis (Adds the Luck/Looting I Modifier)
 - 1 x Diamond (for Pickaxe) (Adds ability to mine Obsidian, don’t make a Diamond Pickaxe or I will HUNT YOU DOWN!!! Not really lol)
 
-Dense – Lasts Longer
-Ecological – Repair over time
-Well Established - +XP
+**Traits:**
 
-Pickaxe Durability: 500 | Mining Level: Diamond | Mining Speed: 6.8
-Cross Guard Durability: 522 | Attack: 2.93 | Spammable
-Wide Guard Durability: 875 | Attack: 5.5 | Blockheads
-Hand Guard Durability: 835 | Attack: 5.4 | Long Jumper
+- Dense – Lasts Longer
+- Ecological – Repair over time
+- Well Established - +XP
+
+**Stat Estimates:**
+
+- Pickaxe: Durability 500 | Mining Level: Diamond | Mining Speed: 6.8
+- Cross Guard: Durability 522 | Attack: 2.93 | Spammable
+- Wide Guard: Durability 875 | Attack: 5.5 | Blockheads
+- Hand Guard: Durability 835 | Attack: 5.4 | Long Jumper
