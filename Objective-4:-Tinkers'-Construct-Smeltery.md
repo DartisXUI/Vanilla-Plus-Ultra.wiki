@@ -7,8 +7,7 @@
 **Crafting 1:**
 
 - 90 x Sand + 90 x Clay + 90 x Gravel into 180 x Grout
-
-**NOTE:** Craft when able – will reduce 3 stacks into 2
+- **NOTE:** Craft when able – will reduce 3 stacks into 2
 
 **Smelting:**
 
