@@ -1,28 +1,28 @@
-Minimum Materials: (3 stacks each + 6 glass for deluxe)
+**Minimum Materials:** (3 stacks each + 6 glass for deluxe)
 
-92 x Sand
-90 x Clay
-90 x Gravel
+   92 x Sand
+   90 x Clay
+   90 x Gravel
 
-Craft:
+**Crafting 1:**
 
-90 x Sand + 90 x Clay + 90 x Gravel into 180 x Grout
-Craft when able – will reduce 3 stacks into 2
+   90 x Sand + 90 x Clay + 90 x Gravel into 180 x Grout
+   Craft when able – will reduce 3 stacks into 2
 
-Smelt:
+**Smelting:**
 
-2 x Sand into 2xGlass
-180 x Grout into 180 x Seared Bricks (Items)
+   2 x Sand into 2xGlass
+   180 x Grout into 180 x Seared Bricks (Items)
 
-Craft:
+**Crafting 2:**
 
-1 x Smeltery Controller
-2 x Seared Tanks (6 for deluxe)
-2 x Casting Tables (3 for deluxe)
-1 x Casting Basin (3 for deluxe)
-3 x Smeltery Drains (6 for deluxe)
-3 x Seared Faucets (6 for deluxe)
-26 x Seared Bricks (Block) (all for deluxe?)
+   1 x Smeltery Controller
+   2 x Seared Tanks (6 for deluxe)
+   2 x Casting Tables (3 for deluxe)
+   1 x Casting Basin (3 for deluxe)
+   3 x Smeltery Drains (6 for deluxe)
+   3 x Seared Faucets (6 for deluxe)
+   26 x Seared Bricks (Block) (all for deluxe?)
 
 Smeltery Construction:
 
@@ -41,4 +41,4 @@ Smeltery Construction:
 7. Next to the Seared Tanks, place your Smelery Controller
 
 8. Fill this current Ring level with more Seared Brick (Block)s
-OPTIONAL: You can build this as high as you want – but doing so will only increase the amount of material you can hold at once
+**OPTIONAL:** You can build this as high as you want – but doing so will only increase the amount of material you can hold at once
