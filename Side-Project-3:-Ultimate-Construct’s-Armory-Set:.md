@@ -23,26 +23,22 @@
    - Make 2 Chestplates – or just choose one
 
    ##### Mining Ability Set
-
-      - Add 1 x Invisible Ink to render it invisible
-      - Add 1 x Knapsack for extra inventory storage
-      - Add 1 x Gauntlet of Far Reach to mine up to 7 blocks away
+   - Add 1 x Invisible Ink to render it invisible
+   - Add 1 x Knapsack for extra inventory storage
+   - Add 1 x Gauntlet of Far Reach to mine up to 7 blocks away
 
    ##### Combat Ability Set
-
-      - Add 1 x Cloak of Invisibility to allow you to toggle full invisibility for yourself
-      - Add 1 x Gauntlet of Power to increase Attack Damage
+   - Add 1 x Cloak of Invisibility to allow you to toggle full invisibility for yourself
+   - Add 1 x Gauntlet of Power to increase Attack Damage
  
 ### HELMET OPTIONS:
 
    - Make 2 Helmets – or just choose one
 
-      ##### Mining Ability Set
+   ##### Mining Ability Set
+   - Add 1 x Traveller’s Goggles (Night Vision)
+   - Add 2 x Glass (side by side) and 1 x Prismarine Crystal to your Helmet to add temporary underwater breathing
 
-      - Add 1 x Traveller’s Goggles (Night Vision)
-      - Add 2 x Glass (side by side) and 1 x Prismarine Crystal to your Helmet to add temporary underwater breathing
-
-      ##### Combat Ability Set
-
-      - Add 1 x Travellers’ Goggles (Soul Sight) to see any mob or player when they move
-      - Add 2 x Glass (side by Side) and 1 x Prismarine Crystal to your Helmet to add temporary underwater breathing
+   ##### Combat Ability Set
+   - Add 1 x Travellers’ Goggles (Soul Sight) to see any mob or player when they move
+   - Add 2 x Glass (side by Side) and 1 x Prismarine Crystal to your Helmet to add temporary underwater breathing
