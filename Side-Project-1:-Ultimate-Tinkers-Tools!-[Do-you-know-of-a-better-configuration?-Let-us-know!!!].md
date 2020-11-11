@@ -4,7 +4,7 @@ Use Pulverizer From Thermal As It Works Better Than Simple Enderio, Which Cant P
 - Steel Blend is: 1:4-Pulvrized Iron:Pulverized Coal
 - Adamantium Blend is: 1:2-Vibranium Dust:Steel Blend
 
-##### Pickaxe Group Project!
+### Pickaxe Group Project!
 
 - Head: Adamantium (2,500 | Cobalt | 15 | Sharp)
 - Tool Rod: Adamantium (x4 | +2,000 | Sharp)
@@ -25,7 +25,7 @@ Use Pulverizer From Thermal As It Works Better Than Simple Enderio, Which Cant P
   or
 - Petramor: Consumes Stone for Durability
 
-##### Sword Group Project!
+### Sword Group Project!
 
 - Sword Blade: Adamantium (16,300 | Sharp)
 - Tool Rod: Adamantium (x4 | +2,000 | Sharp)
@@ -50,7 +50,7 @@ Use Pulverizer From Thermal As It Works Better Than Simple Enderio, Which Cant P
 - Cold-Blooded: Extra Damage to Targets with Full Health
 - Crude: Extra Damage to Unarmored Enemies
 
-##### Crossbow Group Project!
+### Crossbow Group Project!
 
 - Bowlimb: Adamantium (Durability: 16,300 | Draw Speed: 0.17| Range: 12 | Bonus Damage: 15 | Sharp)
 - Tough Tool Rod: Adamantium (x4 | +2,000 | +600 | Sharp)
@@ -58,6 +58,10 @@ Use Pulverizer From Thermal As It Works Better Than Simple Enderio, Which Cant P
 - Bowstring: Rubber (x2.61 | Slingshot) or String (x1)
 - Bolt Core: Reeds (Sugar Cane) (x1.5 | +20 | Breakable)
 - Bolt Metal: Adamantium (2 x Ingots) (Sharp)
+
+**Embossment Options:**
+
+- Wooden Arrow Shaft (Eccological)
 
 **Stat Estimates:**
 
