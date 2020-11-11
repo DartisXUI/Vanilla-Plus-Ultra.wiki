@@ -16,8 +16,7 @@
    - Place each of these Patterns into your Pattern Chest
 
 3. Go to your Part Builder with some Cobblestone & Wood Planks to start with
-
-**NOTE:** Metal Parts require the Smeltery, a Bucket of Lava, 3 x Aluminium Ore & 1 x Copper Ore at minimum
+- **NOTE:** Metal Parts require the Smeltery, a Bucket of Lava, 3 x Aluminium Ore & 1 x Copper Ore at minimum
 
 4. Place your Cobblestone into the top right hand slot 
 
@@ -41,7 +40,6 @@
 8. This is the Order of making any Tinker Tools & Weapons
 
 9. You can upgrade your Tool Station to a Tool Forge by crafting it with 3 x Seared Bricks (Block) + 4 x Metal Blocks (Any)
-
-**NOTE:** This allows access to higher tier Tools and Weapons
+- **NOTE:** This allows access to higher tier Tools and Weapons
 
 10. Once you have a basic understanding of how to make the Parts into Tools, use the NEI (Right Side of the Screen in Inventory or Crafting GUI) and search for “Tool Rod”, “Pickaxe Head”, etc to find the best Material Statistics (ie: Durability, Mining Speed, Mining Level, Attack, etc) and aim to craft those Tools & Weapons
