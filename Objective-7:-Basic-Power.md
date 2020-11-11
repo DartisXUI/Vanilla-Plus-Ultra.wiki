@@ -4,7 +4,7 @@
 - 1-4 x Arboreal Extractors per Spruce Tree
 - **NOTE:** Arboreal Extractors do not require power
 - **NOTE:** Each Extractor must be placed at the base of the Tree
-- **NOTE: Trees must be naturally grown – not built manually
+- **NOTE:** Trees must be naturally grown – not built manually
 - **NOTE:** Tree must stay on at least one block of Dirt
 - **NOTE:** Dark/Oak Trees produce Sap with this setup
 - Enough Fluid Conduit (go Pressurized Fluid Conduit if you can)
