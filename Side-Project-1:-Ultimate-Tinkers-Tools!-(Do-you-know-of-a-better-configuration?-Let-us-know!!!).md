@@ -34,7 +34,7 @@ Use Pulverizer From Thermal As It Works Better Than Simple Enderio, Which Cant P
 **Embossment Options:**
 
 - Manyullyn (? | Cold-Blooded)
-- Flint (? | Crude II) (Sword Blade Embossment)
+- Flint (? | Crude II)
 
 **Stat Estimates:**
 
