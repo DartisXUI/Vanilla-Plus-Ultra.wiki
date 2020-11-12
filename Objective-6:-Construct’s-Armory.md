@@ -1,6 +1,6 @@
 1. To start with, craft a Crafting Station with 4 x Blank Stencils to make an Armor Station. This will allow you to Craft the individual Armory Pieces
 
-2. If you want to Modify your Armor Pieces, you’ll need to upgrade your Armor Station to a Armor Forge, with the same recipe as a Tool Forge
+2. If you want to Modify your Armor Pieces, you’ll need to upgrade your Armor Station to an Armor Forge, with the same recipe as a Tool Forge
 
 3. Each Piece of Armor requires:
 
